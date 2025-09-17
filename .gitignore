@@ -1,0 +1,27 @@
+# node_modules: carpeta de dependencias (NO debe subirse)
+node_modules/
+
+# archivo de bloqueo de dependencias (opcional)
+package-lock.json
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# sistema operativo
+.DS_Store
+Thumbs.db
+
+# entorno de desarrollo
+.env
+.env.local
+.vscode/
+
+# archivo de salida si usas nodemon
+*.log
+
+# backups o archivos temporales
+*.bak
+*.tmp
+*.swp
